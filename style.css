@@ -1,0 +1,129 @@
+body {
+  text-align: center;   /* centers inline/block-inline elements like h1, h2, button */
+  margin: 0;
+  font-family: sans-serif;
+}
+body::before {
+  content: "Made by Muhammad Kashif";
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5rem;         /* default for large screens */
+  font-weight: bold;
+  color: rgba(0, 0, 0, 0.05);
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: -1;
+}
+
+/* Medium screens (tablets) */
+@media (max-width: 992px) {
+  body::before {
+    font-size: 3rem;
+  }
+}
+
+/* Small screens (phones) */
+@media (max-width: 576px) {
+  body::before {
+    font-size: 2rem;
+  }
+}
+
+.btn-container {
+    width: 90%;      
+    max-width: 400px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin: 0px auto;
+}
+.btn {
+    flex: 1 1 40%;    
+    aspect-ratio: 1;
+    border: 0.5rem solid black;
+    border-radius: 1rem;
+}
+h1 {
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    margin: 0px;
+}
+h2 {
+    font-size: clamp(1rem, 4vw, 1.5rem);
+    display: inline-block;
+     margin: 0px;
+     margin-bottom: 10px;
+}
+
+button{
+    padding: 0.8rem 1rem;
+    background: linear-gradient(90deg, rgb(219, 99, 99), rgb(194, 194, 83), rgb(215, 75, 192), rgb(95, 156, 95));
+    border: none;
+    border-radius: 1rem;
+    margin: 1rem;
+    
+}
+.red{
+    background-color: rgb(219, 99, 99);
+}
+.yellow{
+    background-color: rgb(194, 194, 83);
+}
+.purple{
+    background-color: rgb(215, 75, 192);
+}
+.green{
+    background-color: rgb(95, 156, 95);
+}
+.flash{
+    background-color: white;
+}
+.userflash{
+    background-color: green;
+}
+@media screen and (max-width: 404px) {
+    .btn {
+        flex: 1 1 35%;
+        border: 0.3rem solid black;
+    }
+    h1, h2 {
+        font-size: 1.2rem;
+    }
+}
+
+footer {
+    background: #f4f4f4;         /* Light background */
+    padding: 15px 20px;
+    margin-top: 30px;
+    text-align: center;
+    border-top: 1px solid #ddd;  /* Subtle divider */
+  }
+
+  footer p {
+    font-size: 0.9rem;
+    color: #444;
+    margin: 0;
+    line-height: 1.4;
+  }
+
+  footer .author {
+    font-weight: bold;
+    color: #007acc;              /* Highlight your name */
+  }
+
+  /* Responsive tweaks */
+  @media (max-width: 768px) {
+    footer p {
+      font-size: 0.85rem;
+      padding: 0 10px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    footer p {
+      font-size: 0.8rem;
+    }
+  }
